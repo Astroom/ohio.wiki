@@ -4,3 +4,4 @@ Problem 2 An unfriendly alien uses advanced technology to cool all of the gas in
 外星人把太阳固定在0.01K , 太阳会变成黑洞吗？如果不会，在多大半径塌缩会停止？
 
 
+![第二题等待砖拍](https://www.dropbox.com/s/o1jym6jqnbnwcnl/P2.pic.jpg?dl=0)
