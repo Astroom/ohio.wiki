@@ -2,8 +2,7 @@ Date: 16/06/30
 
 P1: Is proper rotation of nearby galaxies observable?
 紧邻星系本动转动可观测吗？
-
-
+all problems link: http://www.astronomy.ohio-state.edu/~dhw/Oom/questions.html
 
 参考解答
 
